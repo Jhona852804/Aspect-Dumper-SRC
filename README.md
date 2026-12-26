@@ -28,7 +28,7 @@ aspect/core/io/dumped_output.lua
 
 ## Disclaimer
 
-This repository is intended to preserve the original source code of the dumper. No fixes, optimizations, or additional features have been applied.
+This repository is intended to preserve the original source code of the dumper. No fixes, optimizations, or additional features have been applied, with the exception of `4sp3ct_fixed.luau`, in which the path traversal and real filesystem access vulnerabilities have been fixed.
 
 ## Community
 
